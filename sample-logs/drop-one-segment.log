@@ -1,0 +1,34 @@
+CWND cwnd=1 ssthresh=64 phase=slow_start
+SEND seq=0 size=1000
+ACK ack=0 rtt=56.245
+RTT sample=56.245 estimated=56.245 deviation=28.123 timeout=168.735
+CWND cwnd=2 ssthresh=64 phase=slow_start
+SEND seq=1 size=1000
+SEND seq=2 size=1000
+DUP_ACK ack=0 count=1
+TIMEOUT base=1 resending=2 rto_before=168.735 rto_after=337.471
+CWND cwnd=1 ssthresh=2 phase=slow_start
+RESEND seq=1 reason=timeout
+RESEND seq=2 reason=timeout
+ACK ack=1
+CWND cwnd=2 ssthresh=2 phase=congestion_avoidance
+ACK ack=2
+SEND seq=3 size=1000
+SEND seq=4 size=1000
+ACK ack=3 rtt=32.136
+RTT sample=32.136 estimated=53.232 deviation=27.119 timeout=161.708
+CWND cwnd=3 ssthresh=2 phase=congestion_avoidance
+ACK ack=4 rtt=34.262
+RTT sample=34.262 estimated=50.860 deviation=25.082 timeout=151.188
+SEND seq=5 size=1000
+SEND seq=6 size=1000
+SEND seq=7 size=1000
+ACK ack=5 rtt=32.035
+RTT sample=32.035 estimated=48.507 deviation=23.518 timeout=142.578
+ACK ack=6 rtt=33.433
+RTT sample=33.433 estimated=46.623 deviation=21.407 timeout=132.250
+CWND cwnd=4 ssthresh=2 phase=congestion_avoidance
+ACK ack=7 rtt=34.108
+RTT sample=34.108 estimated=45.058 deviation=19.184 timeout=121.794
+COMPLETE segments=8 retransmissions=2 time=407.082
+STATS segments_sent=8 retransmissions=2 dup_acks=1 timeouts=1 final_cwnd=4 avg_rtt=37.036 total_time=407.082
