@@ -1,0 +1,14 @@
+# Build output
+*.class
+out/
+
+# Logs from local runs
+*.log
+!sample-logs/*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+__pycache__/
